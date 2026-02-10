@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Zacharie Ntchantchou</h1>
 <h3 align="center">A passionate fullstack JS developer from France</h3>
 
-- 🌱 I’m currently learning **Terraform**
+- 🌱 I’m currently Learning **Terraform** and **LitComponents** and **advanced SQL**
 
 - 👨‍💻 All of my projects are available at [zacharie-ntc.dev](https://zacharie-ntc.dev)
 
